@@ -1,1 +1,5 @@
-ekhane source_code_ipynb te colab notebbok er original code gulo ace, oigulo kno jno dekha jayna github a, but download kore vs code or colab diye open korle dekha jay. tai github theke dekhar jnno source_code folder e .py version gulo ace.
+This repository contains all the source code for the CANS 2025 paper “Attention-Based Code Summarization for Multi-Label Vulnerability Detection.”
+
+The original implementations are provided as Google Colab notebooks in the source_code_ipynb directory. However, these notebooks may not render correctly on GitHub due to widget and metadata issues, even though they open and run properly when downloaded and opened in VS Code or Google Colab.
+
+To ensure that the code is viewable directly on GitHub, equivalent .py versions of the source code are provided in the source_code directory.
