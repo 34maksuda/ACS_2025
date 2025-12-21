@@ -4,3 +4,4 @@ The original implementations are provided as Google Colab notebooks in the sourc
 
 To ensure that the code is viewable directly on GitHub, equivalent .py versions of the source code are provided in the source_code directory.
 Draper Vdisc.pdf is the paper related to the main dataset and we used the subset version of it for the experiments.
+balanced_subset_vulnerability_dataset_20k.zip contains the csv dataset used in this paper which is the subset of Draper VDISC dataset.
