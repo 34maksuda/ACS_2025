@@ -1,0 +1,1 @@
+ekhane source_code_ipynb te colab notebbok er original code gulo ace, oigulo kno jno dekha jayna github a, but download kore vs code or colab diye open korle dekha jay. tai github theke dekhar jnno source_code folder e .py version gulo ace.
